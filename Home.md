@@ -6,17 +6,18 @@ Other topics (alphabetized): [[Archive of Feedback]] * [[Failure to Provide Info
 
 ----------------
 
-=== External Links ===
+External Links
+--------------
 
-* [https://kx2.afms.mil/kj/kx8/ANGMedical_Standards/Pages/home.aspx ANG Medical Standards on KX]
+* [ANG Medical Standards on KX](https://kx2.afms.mil/kj/kx8/ANGMedical_Standards/Pages/home.aspx)
 
-* [https://eissp.ang.af.mil/func/medical/SGPA/Pages/default.aspx?PageView=Shared&InitialTabId=Ribbon.WebPartPage&VisibilityContext=WSSWebPartPage ANG Medical Standards Sharepoint]
+* [ANG Medical Standards Sharepoint](https://eissp.ang.af.mil/func/medical/SGPA/Pages/default.aspx?PageView=Shared&InitialTabId=Ribbon.WebPartPage&VisibilityContext=WSSWebPartPage)
 
-* [https://www.my.af.mil/arcnetprod/arcnet/Vrs/Volunteer Volunteer Reserve System]
+* [Volunteer Reserve System](https://www.my.af.mil/arcnetprod/arcnet/Vrs/Volunteer)
 
 ----------------
+Basic Help
+----------------
+* [Markdown cheat-sheet](http://commonmark.org/help/)
 
-=== Meta Wiki ===
-
-[[Getting Started]]
 
