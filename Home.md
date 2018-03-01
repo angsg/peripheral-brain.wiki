@@ -19,5 +19,6 @@ External Links
 Basic Help
 ----------------
 * [Markdown cheat-sheet](http://commonmark.org/help/)
+* [Github-flavored Markdown](https://guides.github.com/features/mastering-markdown/)
 
 
