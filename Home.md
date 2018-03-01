@@ -2,7 +2,9 @@
 
 [[Standards Summary]] * [[Submission Requirements]] * <b>[[Expectations for Waiver Packages]]</b>
 
-Other topics (alphabetized): [[Archive of Feedback]] * [[Failure to Provide Information]] * [[Fire Support]] * [[Jury Duty]] * [[Personally Identifiable Information]] * [[Pregnancy]] * [[:Category:Publication|Publications]] * [[Sharepoint]]
+Other topics (alphabetized): [[Archive of Feedback]] * [[Failure to Provide Information]] * [[Fire Support]] * [[Jury Duty]] * [[Personally Identifiable Information]] * [[Pregnancy]]
+
+Archived, probably useless, topics: [[Sharepoint]]
 
 ----------------
 
