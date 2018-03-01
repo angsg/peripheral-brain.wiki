@@ -1,4 +1,4 @@
-The CA ANG has processes to streamline the rapid mobilization, service, and de-mobilization of members serving as wildfire workers.
+Developed during the [incredible 2008 fire season](https://raw.githubusercontent.com/angsg/peripheral-brain/master/wildfires2008.jpg), the CA ANG has processes to streamline the rapid mobilization, service, and de-mobilization of members serving as wildfire workers.
 
 Introduction
 ------------
