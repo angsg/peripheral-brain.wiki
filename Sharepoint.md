@@ -1,3 +1,5 @@
+_California abandoned the Sharepoint system of package submissions after the Air Force introduced great instability into the Sharepoint platform bu "upgrading" it in early 2017._
+
 Adding a new user to the CA-ANG SG Sharepoint
 ---------------------------------------------
 
