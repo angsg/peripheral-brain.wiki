@@ -25,7 +25,7 @@ This duty is physically taxing and occurs in a physiologically strenuous environ
 Pre-deployment screening form
 -----------------------------
 
-See: [[Media:wildfire_medical_screening.doc]] [[Media:wildfire_medical_screening_p1.png]] [[Media:wildfire_medical_screening_p2.png]].
+See: [PDF file](https://github.com/angsg/peripheral-brain/blob/master/pre-fire-assessment-v3.pdf)
 
 Instructions:
 * Member completes first page
