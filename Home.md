@@ -4,7 +4,7 @@
 
 Other topics (alphabetized): [[Archive of Feedback]] * [[Failure to Provide Information]] * [[Fire Support]] * [[Jury Duty]] * [[Personally Identifiable Information]] * [[Pregnancy]]
 
-Archived, probably useless, topics: [[Sharepoint]]
+<small>Archived, probably useless, topics: [[Sharepoint]]</small>
 
 ----------------
 
@@ -21,6 +21,6 @@ External Links
 Basic Help
 ----------------
 * [Markdown cheat-sheet](http://commonmark.org/help/)
-* [Github-flavored Markdown](https://guides.github.com/features/mastering-markdown/)
+* [Github-flavored Markdown](https://guides.github.com/features/mastering-markdown/) -- Plus: [Cheat sheet](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
 
 
