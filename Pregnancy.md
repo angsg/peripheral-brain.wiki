@@ -28,6 +28,8 @@ NGB/A1PP, who owns the policy, has stated: "...pregnancy does not preclude
 members from commencing an AGR tour if they can perform the required
 duties."
 
+------
+
 -----Original Message----- August 12, 2016
 
 My apologies - In my haste to push this to the field, I failed to address
@@ -35,7 +37,9 @@ the fact that this is NOT just temp/occasional tour AGRs.  If you select a
 pregnant member to fill a vacant AGR perm job, they may commence orders as
 long as they can perform the duties and the state chain of command concurs.
 
------Original Message----- August 12, 2016 
+------
+
+_Message of August 12, 2016_
 
 We continue to receive questions regarding pregnant AGR members starting AGR
 orders.  The below email from NGB/SG was sent to the SG community in March
@@ -46,7 +50,9 @@ all of us.  More to follow, but in the meantime, I'm requesting your
 assistance to ensure the field is aware that pregnancy does not preclude
 members from commencing an AGR tour if they can perform the required duties.
 
------Original Message-----  Wednesday, March 30, 2016
+------
+
+_Message of Wednesday, March 30, 2016_
 
 We have gotten a lot of questions regarding Temp AGR and pregnancy.  
 
