@@ -4,7 +4,7 @@
 
 Other topics (alphabetized): [[Archive of Feedback]] * [[Failure to Provide Information]] * [[Fire Support]] * [[Jury Duty]] * [[Personally Identifiable Information]] * [[Pregnancy]]
 
-Publications: [[AFI 48-123]] * [[ANGI 36-101]] * [[DoDI 6130.03]]
+Publications: [[AFI 48-123]] * [[AFR 160-43]] * [[ANGI 36-101]] * [[DoDI 6130.03]]
 
 <small>Archived, probably useless, topics: [[Sharepoint]]</small>
 
