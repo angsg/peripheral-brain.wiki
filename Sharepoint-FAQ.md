@@ -52,3 +52,5 @@ The second effect is that it becomes very easy to tell packages that still need 
 WHY ARE THERE SO MANY FILES ON THE SHAREPOINT?
 
 I could delete signed packages after a couple weeks or a month, but I like to leave them on the Sharepoint for months and months, because, if questions arise later (especially packages that have been rejected) it is very easy to find them and refresh my memory.
+
+April 2016
