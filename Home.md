@@ -2,11 +2,14 @@
 
 [[Standards Summary]] * [[Submission Requirements]] * <b>[[Expectations for Waiver Packages]]</b>
 
-Other topics (alphabetized): [[Archive of Feedback]] * [[Failure to Provide Information]] * [[Fire Support]] * [[Jury Duty]] * [[Personally Identifiable Information]] * [[Pregnancy]]
+Minor topics (alphabetized):
+* [[Archive of Feedback]] * [[Email-box Addition]] * [[Failure to Provide Information]] * [[Fire Support]] * [[Jury Duty]] * [[Personally Identifiable Information]] * [[Pregnancy]]
 
-Publications: [[AFI 48-123]] * [[ANGI 36-101]] (AGR) * [[ANGI 40-102]] (SAS) * [[DoDI 6130.03]] (Enlistment, etc.) * [[USAF MSD]]
+Publications:
+* [[AFI 48-123]] * [[ANGI 36-101]] (AGR) * [[ANGI 40-102]] (SAS) * [[DoDI 6130.03]] (Enlistment, etc.) * [[USAF MSD]]
 
-<small>Archived, probably useless, topics: [[AFP 161-18]] * [[AFR 160-43]] * [[Sharepoint]]</small>
+Archived, probably useless, topics:
+* [[AFP 161-18]] * [[AFR 160-43]] * [[Sharepoint]]</small>
 
 ----------------
 
