@@ -16,7 +16,7 @@ Archived, probably useless, topics:
 External Links
 --------------
 
-* [ANG Medical Standards on KX](https://kx2.afms.mil/kj/kx8/ANGMedical_Standards/Pages/home.aspx)
+* [ANG Medical Standards on KX](https://kx2.afms.mil/kj/kx8/ANGMedical_Standards/Pages/home.aspx) * [Waiver Guide](https://kx2.afms.mil/kj/kx7/WaiverGuide/Pages/home.aspx)
 
 * [ANG Medical Standards Sharepoint](https://eissp.ang.af.mil/func/medical/SGPA/Pages/default.aspx?PageView=Shared&InitialTabId=Ribbon.WebPartPage&VisibilityContext=WSSWebPartPage)
 
