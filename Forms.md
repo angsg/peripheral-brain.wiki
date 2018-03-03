@@ -1,5 +1,5 @@
 * [AGR Cover Sheet](https://github.com/angsg/peripheral-brain/blob/master/forms/coversheet_AGR_2009.doc)
 * [AIMWTS Worldwide Duty Checklist](https://github.com/angsg/peripheral-brain/blob/master/forms/AIMWTS_WWD_Checklist_2009.doc)
-* [CRS Flying Checklist](https://github.com/angsg/peripheral-brain/blob/master/forms/CRS_Flying_Checklist_Mar_2007.doc)
+* [Corneal Refractive Surgery (CRS) Flying Checklist](https://github.com/angsg/peripheral-brain/blob/master/forms/CRS_Flying_Checklist_Mar_2007.doc) (March 2007 version)
 * [Diving Duty Questionnaire](https://github.com/angsg/peripheral-brain/blob/master/forms/questionnaire_diving_duty_2009.doc)
 * [GO Cover Sheet](https://github.com/angsg/peripheral-brain/blob/master/forms/coversheet_GO_2009.doc)
