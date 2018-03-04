@@ -1,3 +1,5 @@
+The CA-ANG SAS office receives packages via dedicated organizational mailbox.  This page has instructions for setting up the mailbox on Outlook for a new user, plus other administrative matters.
+
 Adding Mailbox to Outlook
 -------------------------
 
