@@ -32,6 +32,3 @@ Basic Help
 ----------------
 * [Markdown cheat-sheet](http://commonmark.org/help/)
 * [Github-flavored Markdown](https://guides.github.com/features/mastering-markdown/) -- Plus: [Cheat sheet](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
-
-DO NOT POST CLASSIFIED MATERIAL
-===============================
