@@ -20,4 +20,4 @@ Unlike active duty, FS is not allowed to clear ANG aviator in DRC3 for local sor
 
 Note:  this guidance used to be in AFI 47-101.  Similar to AFI 48-123 & the MSD, AFI 47-101 was condensed and the "meat" of the guidance was moved to the Dental Management Guide. 
 
-Feb. 2018. <I>Thanks to GA-ANG SAS.</I> 
+Feb. 2018. <I>Thanks to GA SAS.</I> 
