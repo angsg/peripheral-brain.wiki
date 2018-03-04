@@ -1,7 +1,7 @@
 ![Wiki logo](https://raw.githubusercontent.com/angsg/peripheral-brain/master/wiki_logo.png)
 
 Major topics:
-<b>[[Expectations for Waiver Packages]]</b> * [[Submission Requirements]] [[Standards Summary]] * [[ Forms ]]
+* <b>[[Expectations for Waiver Packages]]</b> * [[Submission Requirements]] [[Standards Summary]] * [[ Forms ]]
 
 Minor topics (alphabetized):
 * [[Archive of Feedback]] * [[Email-box Addition]] * [[Failure to Provide Information]] * [[Fire Support]] * [[Jury Duty]] * [[Personally Identifiable Information]] * [[Pregnancy]]
