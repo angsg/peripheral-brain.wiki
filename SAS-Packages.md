@@ -27,3 +27,4 @@ Tips
     * That the member has been counseled on the hazards of tobacco use, and
     * That the member has been offered assistance in quitting, and
     * The member's response to the offer.
+  * Tobacco-use is a fatal, difficult-to-treat, contagious disease that lowers readiness.  The above is a minimal standard of care.
