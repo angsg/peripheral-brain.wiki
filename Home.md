@@ -25,7 +25,7 @@ External Links
 
 * [ANG Medical Standards Sharepoint](https://eissp.ang.af.mil/func/medical/SGPA/Pages/default.aspx?PageView=Shared&InitialTabId=Ribbon.WebPartPage&VisibilityContext=WSSWebPartPage)
 
-* [ANG Medical Carepoint](https://carepoint.health.mil/sites/ANGSG/SGP/SAS/Pages/default.aspx)
+* [ANG SAS Carepoint](https://carepoint.health.mil/sites/ANGSG/SGP/SAS/Pages/default.aspx)
 
 * [Volunteer Reserve System](https://www.my.af.mil/arcnetprod/arcnet/Vrs/Volunteer)
 
