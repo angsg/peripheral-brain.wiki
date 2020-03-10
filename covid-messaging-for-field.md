@@ -1,6 +1,6 @@
-1. The following is guidance based on the most current information. Be advised this is a rapidly evolving threat, and all service members should remain attentive for updates and changes as we respond to this novel Corona Virus (COVID-19) outbreak.
+1. The following is guidance based on the most current information. Be advised this is a rapidly evolving threat, and all service members should remain attentive for updates and changes as we respond to this novel coronavirus (COVID-19) outbreak.
 
-2. The coronavirus is today a major threat to the military readiness of every National Guard unit in California.
+2. The coronavirus is today a major threat to the military readiness of every National Guard unit.
 
 3. GENERAL MEASURES for FORCE HEALTH PROTECTION: The threat can be lowered if you take certain actions.
 
@@ -29,16 +29,24 @@ date/time of the call.
     * IF YOU HAVE NOT YET HAD AN INFLUENZA SHOT, GET ONE. It is a regulatory requirement to maintain your medical readiness.
 
     * WASH YOUR HANDS FREQUENTLY. The virus can be spread on things that other people have touched.
-iii. KEEP HAND SANITIZER IN YOUR CAR. Wash your hands every time you get in the car.
-iv. DON’T TOUCH YOUR FACE. This is difficult to do, but it will stop a major way of catching the virus.
-v. STOP SMOKING. Your lungs will become more resistant to infection in just a few days because of all the tar and impurities in cigarette smoke.
-vi. GET PLENTY OF SLEEP. Your immune system is weaker when you are sleep deprived.
-vii. EAT HEALTHY AND DRINK SUFFICIENT WATER.
-viii. STAY OUT OF THE GYM. There are lots of people touching lots of
+
+    * KEEP HAND SANITIZER IN YOUR CAR. Wash your hands every time you get in the car.
+
+    * DON’T TOUCH YOUR FACE. This is difficult to do, but it will stop a major way of catching the virus.
+
+    * STOP SMOKING. Your lungs will become more resistant to infection in just a few days because of all the tar and impurities in cigarette smoke.
+
+    * GET PLENTY OF SLEEP. Your immune system is weaker when you are sleep deprived.
+
+    * EAT HEALTHY AND DRINK SUFFICIENT WATER.
+
+    * STAY OUT OF THE GYM. There are lots of people touching lots of
 surfaces there.
-ix. DON’T EXERCISE TO EXHAUSTION. Exhaustion weakens your
+
+    * DON’T EXERCISE TO EXHAUSTION. Exhaustion weakens your
 immune system.
-x. DON’T RISK SPREADING THE VIRUS to other people, even if you
+
+    * DON’T RISK SPREADING THE VIRUS to other people, even if you
 feel well.
 1. COUGH INTO YOUR ELBOW. Don’t cough into your hand.
 2. WASH YOUR HANDS FREQUENTLY.
@@ -55,8 +63,8 @@ medications approved to treat it.
 c. Nonpharmaceutical interventions are actions (as noted above, apart from
 getting vaccinated and taking medicine) that people and communities can
 take to help slow the spread of respiratory illnesses like COVID-19.
-d. Currently, nonpharmaceutical interventions are the most important
+
+    d. Currently, nonpharmaceutical interventions are the most important
 response strategy against COVID-19.
  
-e. AllcommunitiescantakemeasurestoreducethespreadofCOVID-19. Everyone has a role to play in getting ready and staying healthy.
-4. The POC for this action is the undersigned, a
+    e. All communities can take measures to reduce the spread of COVID-19. Everyone has a role to play in getting ready and staying healthy.
