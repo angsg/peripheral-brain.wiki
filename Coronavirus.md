@@ -7,3 +7,7 @@ Several pages in this Wiki contain suggestions for specific actions that may pro
 * [[covid-messaging-for-field]]
 
 * [[covid-messaging-for-commanders]]
+
+* [Protocols related to infected persons](protocols-for-infected-persons)
+
+* [HPCON levels](https://www.beale.af.mil/News/Article-Display/Article/2107136/health-protection-condition-hpcon-bravo-in-response-to-covid-19/)
